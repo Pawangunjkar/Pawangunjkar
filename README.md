@@ -24,7 +24,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-    <img src="assets/activity.svg" width="812" alt="Public activity in the last six months: 313 contributions on 36 days. Code by language: Python 64%, Java 15%, Kotlin 13%, TypeScript 5%, Other 3%.">
+    <img src="assets/activity.svg" width="812" alt="Public activity in the last six months: 315 contributions on 36 days. Code by language: Python 64%, Java 15%, Kotlin 13%, TypeScript 5%, Other 3%.">
   </picture>
 </p>
 
