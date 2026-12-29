@@ -6,6 +6,7 @@ export default {
   place: 'Pune, India',
   careerStart: '2016-05',
   linkedin: 'https://www.linkedin.com/in/pawan-gunjkar-25b44879/',
+  portfolio: { url: 'https://career-portfolio.vercel.app', title: 'See my full portfolio', text: 'My work, career, skills and resume on one page' },
 
   // color: amber = Java, teal = AI, blue = data, rose = DevOps
   career: [

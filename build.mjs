@@ -69,8 +69,9 @@ const wrap = (s, max) => s.split(' ').reduce((l, w) => {
   return l;
 }, []);
 
-function svg(file, w, h, title, faces, css, body) {
-  writeFileSync(at(`assets/${file}.svg`), `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${n1(h)}" viewBox="0 0 ${w} ${n1(h)}" role="img" aria-label="${esc(title)}">
+// gap: empty space under the panel, for pictures that sit in rows
+function svg(file, w, h, title, faces, css, body, gap = 0) {
+  writeFileSync(at(`assets/${file}.svg`), `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${n1(h + gap)}" viewBox="0 0 ${w} ${n1(h + gap)}" role="img" aria-label="${esc(title)}">
 <style>${faces.map((f) => FACE[f]).join('')}text{font-family:${SANS}}.m{font-family:${MONO}}${css}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="${w - 1}" height="${n1(h - 1)}" rx="8" fill="${INK}" stroke="${LINE}"/>
 ${body}
@@ -159,6 +160,18 @@ function hero(mobile) {
   svg(mobile ? 'start-mobile' : 'start', W, y + 28, heroAlt, ['sans', 'mono'], css, body);
 }
 const heroAlt = `${cfg.name}. ${cfg.role}, ${cfg.place}. ` + log.map((e) => `${e.when}: ${e.text}.`).join(' ');
+
+// ---------- the way to the portfolio site ----------
+const site = cfg.portfolio.url.replace('https://', '');
+const portfolioAlt = `${cfg.portfolio.title}: ${cfg.portfolio.text}. ${site}`;
+function portfolio(mobile) {
+  const W = mobile ? 380 : 840, P = mobile ? 20 : 28, H = mobile ? 146 : 104;
+  const bw = mobile ? W - 2 * P : 262, bx = W - P - bw, by = mobile ? 82 : 30;
+  let body = text(P, mobile ? 40 : 48, cfg.portfolio.title, { size: 22, weight: 700 });
+  body += text(P, mobile ? 63 : 75, cfg.portfolio.text, { size: mobile ? 14 : 15, fill: MUTED });
+  body += `<rect x="${bx}" y="${by}" width="${bw}" height="44" rx="6" fill="${BRIGHT.amber}"/>` + text(bx + bw / 2, by + 28, site, { size: 16, weight: 600, fill: INK, anchor: 'middle' });
+  svg(mobile ? 'portfolio-mobile' : 'portfolio', W, H, portfolioAlt, ['sans'], '', body);
+}
 
 // ---------- 2. the stack ----------
 const stackAlt = 'What I work with. ' + cfg.stack.map((g) => `${g.name}: ${g.skills.join(', ')}.`).join(' ');
@@ -273,30 +286,38 @@ function project(p) {
   if (lines.length > 2) throw new Error(`Description of ${p.repo} is too long for its card`);
   lines.forEach((l, i) => { body += text(22, 66 + i * 21, esc(l), { size: 14.5 }); });
   body += `<circle cx="27" cy="117" r="5" fill="${C[LANG[lang]] || C.other}"/>` + text(39, 122, lang, { size: 13, fill: MUTED });
-  svg(`project-${p.repo}`, 416, 144, `${p.repo}: ${p.text} ${lang}.`, ['sans'], '', body);
+  svg(`project-${p.repo}`, 416, 144, `${p.repo}: ${p.text} ${lang}.`, ['sans'], '', body, 14);
 }
 
 mkdirSync(at('assets/'), { recursive: true });
-for (const m of [false, true]) { hero(m); stack(m); activity(m); }
+for (const m of [false, true]) { hero(m); portfolio(m); stack(m); activity(m); }
 cfg.projects.forEach(project);
 
 // ---------- README ----------
-const wide = (f, alt) => `<p>
-  <picture>
+// The project cards are 412 px so two still fit side by side in a 1280 px window.
+// "justify" pushes each pair to both edges; the last pair needs the activity
+// picture after it in the same paragraph, because a final line is not stretched.
+// 846 px is the full width of the README box on a computer.
+const picture = (f, alt) => `<picture>
     <source media="(max-width: 600px)" srcset="assets/${f}-mobile.svg">
-    <img src="assets/${f}.svg" width="812" alt="${esc(alt)}">
-  </picture>
+    <img src="assets/${f}.svg" width="846" alt="${esc(alt)}">
+  </picture>`;
+const wide = (f, alt) => `<p>
+  ${picture(f, alt)}
 </p>`;
 const gh = `https://github.com/${cfg.user}`;
 writeFileSync(at('README.md'), `${wide('start', heroAlt)}
 
-${wide('stack', stackAlt)}
-
 <p>
-${cfg.projects.map((p) => `  <a href="${gh}/${p.repo}"><img src="assets/project-${p.repo}.svg" width="404" alt="${esc(`${p.repo}: ${p.text}`)}"></a>`).join('\n')}
+  <a href="${cfg.portfolio.url}">${picture('portfolio', portfolioAlt)}</a>
 </p>
 
-${wide('activity', activityAlt)}
+${wide('stack', stackAlt)}
+
+<p align="justify">
+${cfg.projects.map((p) => `  <a href="${gh}/${p.repo}"><img src="assets/project-${p.repo}.svg" width="412" alt="${esc(`${p.repo}: ${p.text}`)}"></a>`).join('\n')}
+  ${picture('activity', activityAlt)}
+</p>
 
 <p>
   <a href="${gh}?tab=repositories">See all my public projects</a> or <a href="${cfg.linkedin}">connect with me on LinkedIn</a>.

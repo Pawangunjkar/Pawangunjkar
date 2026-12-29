@@ -1,30 +1,34 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/start-mobile.svg">
-    <img src="assets/start.svg" width="812" alt="Pawan Gunjkar. Java architect and AI tech lead, Pune, India. 2016-05: Java payment gateway and point of sale for US retailers. 2019-02: Order management and sales engine, monolith to microservices. 2023-07: AI agents for developers and DevOps teams. 2025-11: Tech lead for an agent framework, orchestrators and MCP servers. 2026-12: 29 public projects, 18 of them MCP servers. 2026-12: Started PawanGunjkar in 10.5 years.">
+    <img src="assets/start.svg" width="846" alt="Pawan Gunjkar. Java architect and AI tech lead, Pune, India. 2016-05: Java payment gateway and point of sale for US retailers. 2019-02: Order management and sales engine, monolith to microservices. 2023-07: AI agents for developers and DevOps teams. 2025-11: Tech lead for an agent framework, orchestrators and MCP servers. 2026-12: 29 public projects, 18 of them MCP servers. 2026-12: Started PawanGunjkar in 10.5 years.">
   </picture>
+</p>
+
+<p>
+  <a href="https://career-portfolio.vercel.app"><picture>
+    <source media="(max-width: 600px)" srcset="assets/portfolio-mobile.svg">
+    <img src="assets/portfolio.svg" width="846" alt="See my full portfolio: My work, career, skills and resume on one page. career-portfolio.vercel.app">
+  </picture></a>
 </p>
 
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg">
-    <img src="assets/stack.svg" width="812" alt="What I work with. Java: Spring Boot, Microservices, Hibernate / JPA, Spring Batch, REST APIs. AI agents: LangGraph, MCP, RAG, Spring AI, Python. DevOps and cloud: Kubernetes, Docker, Jenkins, GCP, AWS. Data and search: PostgreSQL, Oracle, Kafka, Solr.">
+    <img src="assets/stack.svg" width="846" alt="What I work with. Java: Spring Boot, Microservices, Hibernate / JPA, Spring Batch, REST APIs. AI agents: LangGraph, MCP, RAG, Spring AI, Python. DevOps and cloud: Kubernetes, Docker, Jenkins, GCP, AWS. Data and search: PostgreSQL, Oracle, Kafka, Solr.">
   </picture>
 </p>
 
-<p>
-  <a href="https://github.com/Pawangunjkar/enterprise-commerce-suite"><img src="assets/project-enterprise-commerce-suite.svg" width="404" alt="enterprise-commerce-suite: Demo e-commerce platform for India: 48 Spring Boot services and six React portals."></a>
-  <a href="https://github.com/Pawangunjkar/java-upgrade-planner-mcp"><img src="assets/project-java-upgrade-planner-mcp.svg" width="404" alt="java-upgrade-planner-mcp: Plans and checks moves from Java 8 or 11 to 17 or 21, and from Spring Boot 2 to 3."></a>
-  <a href="https://github.com/Pawangunjkar/java-incident-triage-mcp"><img src="assets/project-java-incident-triage-mcp.svg" width="404" alt="java-incident-triage-mcp: Helps find the cause of Java crashes from stack traces, logs, thread dumps and GC logs."></a>
-  <a href="https://github.com/Pawangunjkar/pulse-jdwp-java-debugging-agent"><img src="assets/project-pulse-jdwp-java-debugging-agent.svg" width="404" alt="pulse-jdwp-java-debugging-agent: LangGraph agent that debugs a running Java application on a remote machine."></a>
-  <a href="https://github.com/Pawangunjkar/ontology-rag-mcp"><img src="assets/project-ontology-rag-mcp.svg" width="404" alt="ontology-rag-mcp: Reads Spring Boot code from GitHub and maps how each REST request flows through it."></a>
-  <a href="https://github.com/Pawangunjkar/jira-mcp"><img src="assets/project-jira-mcp.svg" width="404" alt="jira-mcp: Lets an AI assistant work in Jira Cloud, with 64 tools for work items, sprints and boards."></a>
-</p>
-
-<p>
+<p align="justify">
+  <a href="https://github.com/Pawangunjkar/enterprise-commerce-suite"><img src="assets/project-enterprise-commerce-suite.svg" width="412" alt="enterprise-commerce-suite: Demo e-commerce platform for India: 48 Spring Boot services and six React portals."></a>
+  <a href="https://github.com/Pawangunjkar/java-upgrade-planner-mcp"><img src="assets/project-java-upgrade-planner-mcp.svg" width="412" alt="java-upgrade-planner-mcp: Plans and checks moves from Java 8 or 11 to 17 or 21, and from Spring Boot 2 to 3."></a>
+  <a href="https://github.com/Pawangunjkar/java-incident-triage-mcp"><img src="assets/project-java-incident-triage-mcp.svg" width="412" alt="java-incident-triage-mcp: Helps find the cause of Java crashes from stack traces, logs, thread dumps and GC logs."></a>
+  <a href="https://github.com/Pawangunjkar/pulse-jdwp-java-debugging-agent"><img src="assets/project-pulse-jdwp-java-debugging-agent.svg" width="412" alt="pulse-jdwp-java-debugging-agent: LangGraph agent that debugs a running Java application on a remote machine."></a>
+  <a href="https://github.com/Pawangunjkar/ontology-rag-mcp"><img src="assets/project-ontology-rag-mcp.svg" width="412" alt="ontology-rag-mcp: Reads Spring Boot code from GitHub and maps how each REST request flows through it."></a>
+  <a href="https://github.com/Pawangunjkar/jira-mcp"><img src="assets/project-jira-mcp.svg" width="412" alt="jira-mcp: Lets an AI assistant work in Jira Cloud, with 64 tools for work items, sprints and boards."></a>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-    <img src="assets/activity.svg" width="812" alt="Public activity in the last six months: 334 contributions on 38 days. Code by language: Python 63%, Java 14%, Kotlin 13%, TypeScript 8%, Other 3%.">
+    <img src="assets/activity.svg" width="846" alt="Public activity in the last six months: 334 contributions on 38 days. Code by language: Python 63%, Java 14%, Kotlin 13%, TypeScript 8%, Other 3%.">
   </picture>
 </p>
 
