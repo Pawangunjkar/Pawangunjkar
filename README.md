@@ -28,7 +28,7 @@
   <a href="https://github.com/Pawangunjkar/jira-mcp"><img src="assets/project-jira-mcp.svg" width="412" alt="jira-mcp: Lets an AI assistant work in Jira Cloud, with 64 tools for work items, sprints and boards."></a>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-    <img src="assets/activity.svg" width="846" alt="Public activity in the last six months: 334 contributions on 38 days. Code by language: Python 63%, Java 14%, Kotlin 13%, TypeScript 8%, Other 3%.">
+    <img src="assets/activity.svg" width="846" alt="Public activity in the last six months: 338 contributions on 38 days. Code by language: Python 60%, Java 14%, Kotlin 12%, TypeScript 12%, Other 2%.">
   </picture>
 </p>
 
