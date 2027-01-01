@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="assets/start-mobile.svg">
-    <img src="assets/start.svg" width="846" alt="Pawan Gunjkar. Java architect and AI tech lead, Pune, India. 2016-05: Java payment gateway and point of sale for US retailers. 2019-02: Order management and sales engine, monolith to microservices. 2023-07: AI agents for developers and DevOps teams. 2025-11: Tech lead for an agent framework, orchestrators and MCP servers. 2026-12: 29 public projects, 18 of them MCP servers. 2026-12: Started PawanGunjkar in 10.5 years.">
+    <img src="assets/start.svg" width="846" alt="Pawan Gunjkar. Java architect and AI tech lead, Pune, India. 2016-05: Java payment gateway and point of sale for US retailers. 2019-02: Order management and sales engine, monolith to microservices. 2023-07: AI agents for developers and DevOps teams. 2025-11: Tech lead for an agent framework, orchestrators and MCP servers. 2027-01: 29 public projects, 18 of them MCP servers. 2027-01: Started PawanGunjkar in 10.6 years.">
   </picture>
 </p>
 
